@@ -1,34 +1,44 @@
 # Mohamed Maher
 
-**Frontend Developer · React · Next.js · TypeScript**
+**Software Engineer | React, Next.js & TypeScript**  
+Cairo, Egypt · Sinai University Graduate, Arish
 
-I’m a Computer Science graduate who builds web apps for shopping, writing, and discovering films. I’m especially interested in how interfaces remember what people were doing, from the filters they picked to the draft they were writing.
+I am a software engineer focused on building web applications with React, Next.js, and TypeScript. I graduated from Sinai University in Arish and am based in Cairo, Egypt.
 
-[![LinkedIn](https://raw.githubusercontent.com/Mohamed-maher50/Mohamed-maher50/master/assets/social/linkedin.svg)](https://www.linkedin.com/in/mohamed-maher-2937a1204/)
-[![GitHub repositories](https://raw.githubusercontent.com/Mohamed-maher50/Mohamed-maher50/master/assets/social/github.svg)](https://github.com/Mohamed-maher50?tab=repositories)
-[![Facebook](https://raw.githubusercontent.com/Mohamed-maher50/Mohamed-maher50/master/assets/social/facebook.svg)](https://www.facebook.com/mohamed.maher.504819/)
-[![Instagram](https://raw.githubusercontent.com/Mohamed-maher50/Mohamed-maher50/master/assets/social/instagram.svg)](https://www.instagram.com/mohamed_maher36/)
+My work includes responsive interfaces, reusable components, API integration, and bilingual experiences in English and Arabic. I care about clear code organization and interfaces that are easy to use and maintain.
 
-## Selected projects
+## Technical Skills
 
-### [Zatshop](https://github.com/Mohamed-maher50/zatshop) · Online store
+- **Frontend:** TypeScript, JavaScript, React, Next.js App Router, HTML, CSS
+- **UI & Styling:** Tailwind CSS, shadcn/ui, Radix UI, responsive layouts
+- **Data & APIs:** REST APIs, TanStack Query, OpenAPI, openapi-fetch
+- **Forms & Validation:** React Hook Form, Zod
+- **Authentication:** Auth.js / NextAuth
+- **Internationalization:** next-intl, Arabic and English localization, RTL and LTR layouts
+- **Development Tools:** Git, GitHub, ESLint, Prettier
 
-Shoppers can narrow the catalog by brand, category, price, and rating. The [filter sidebar](https://github.com/Mohamed-maher50/zatshop/blob/master/components/FiltrationSidebar.tsx) keeps changes local until the shopper applies them, then updates the URL so they can share the filtered view.
+## How I Approach Development
 
-### [Meta Blog](https://github.com/Mohamed-maher50/meta-blog) · Publishing platform
+- Organize application code around features and clear responsibilities.
+- Build reusable UI components and shared layouts where they make maintenance easier.
+- Use TypeScript and validation schemas to make data handling more predictable.
+- Work with Server and Client Components according to the needs of each interaction.
+- Consider responsive behavior, semantic HTML, and language direction when building interfaces.
 
-Writers can format articles, drop in images, and highlight code. The [rich text editor](https://github.com/Mohamed-maher50/meta-blog/blob/master/components/advanced-editor.tsx) saves a local draft after a half-second pause in typing. The [publishing API](https://github.com/Mohamed-maher50/meta-blog/blob/master/app/api/blogs/route.ts) saves the post and its topic links in one Prisma transaction.
+## Education
 
-### [CinemaHub](https://github.com/Mohamed-maher50/CinemaHub) · Movie discovery
+**Sinai University — Arish, Egypt**  
+University Graduate
 
-Viewers can filter movies by streaming service and share a specific page of results. The [discovery page](https://github.com/Mohamed-maher50/CinemaHub/blob/master/src/pages/DiscoverMovies.jsx) reads the language, filters, and page number from the URL to build the movie request.
+## Opportunities
 
-[Try CinemaHub](https://cinema-hub-nine.vercel.app/) · [View screenshots](https://github.com/Mohamed-maher50/CinemaHub/tree/master/screenshots)
+Interested in software engineering and frontend development opportunities using React, Next.js, and TypeScript.
 
-## Tools I use
+**Work preference:** [Remote / On-site / Hybrid — update as preferred]
 
-- **Interfaces** · React, Next.js, TypeScript, Tailwind CSS
-- **State and forms** · Redux Toolkit, TanStack Query, React Hook Form, Zod
-- **APIs and data** · Express, Prisma, MongoDB
+## Contact
 
-I’m currently learning how to test React components with Vitest and exploring design systems.
+- [LinkedIn](https://www.linkedin.com/in/mohamed-maher-2937a1204/)
+- [GitHub](https://github.com/Mohamed-maher50)
+- [Facebook](https://www.facebook.com/mohamed.maher.504819/)
+- [Instagram](https://www.instagram.com/mohamed_maher36/)
