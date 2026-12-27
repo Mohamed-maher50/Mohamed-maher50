@@ -38,7 +38,7 @@ Interested in software engineering and frontend development opportunities using 
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/mohamed-maher-2937a1204/)
-- [GitHub](https://github.com/Mohamed-maher50)
-- [Facebook](https://www.facebook.com/mohamed.maher.504819/)
-- [Instagram](https://www.instagram.com/mohamed_maher36/)
+[![LinkedIn](assets/social/linkedin.svg)](https://www.linkedin.com/in/mohamed-maher-2937a1204/)
+[![GitHub](assets/social/github.svg)](https://github.com/Mohamed-maher50)
+[![Facebook](assets/social/facebook.svg)](https://www.facebook.com/mohamed.maher.504819/)
+[![Instagram](assets/social/instagram.svg)](https://www.instagram.com/mohamed_maher36/)
