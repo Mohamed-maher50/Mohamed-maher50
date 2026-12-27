@@ -4,7 +4,10 @@
 
 I’m a Computer Science graduate who builds web apps for shopping, writing, and discovering films. I’m especially interested in how interfaces remember what people were doing, from the filters they picked to the draft they were writing.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/mohamed-maher-2937a1204/) · [Browse my repositories](https://github.com/Mohamed-maher50?tab=repositories)
+[![LinkedIn](https://raw.githubusercontent.com/Mohamed-maher50/Mohamed-maher50/master/assets/social/linkedin.svg)](https://www.linkedin.com/in/mohamed-maher-2937a1204/)
+[![GitHub repositories](https://raw.githubusercontent.com/Mohamed-maher50/Mohamed-maher50/master/assets/social/github.svg)](https://github.com/Mohamed-maher50?tab=repositories)
+[![Facebook](https://raw.githubusercontent.com/Mohamed-maher50/Mohamed-maher50/master/assets/social/facebook.svg)](https://www.facebook.com/mohamed.maher.504819/)
+[![Instagram](https://raw.githubusercontent.com/Mohamed-maher50/Mohamed-maher50/master/assets/social/instagram.svg)](https://www.instagram.com/mohamed_maher36/)
 
 ## Selected projects
 
